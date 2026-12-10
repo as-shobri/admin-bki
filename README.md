@@ -49,8 +49,8 @@ Buka `js/config.js`, ubah `aktif: false` menjadi `aktif: true` pada modul yang h
 ```
 PROYEK: Website Administrasi Prodi BKI STAI Al Falah Pamekasan
 Teknologi: HTML, Bootstrap 5, JavaScript, Google Apps Script + Google Sheets, GitHub Pages
-Struktur: index.html, css/style.css, js/config.js (CONFIG.API_URL, CONFIG.modul), js/app.js, apps-script/Code.gs (doGet dengan parameter ?aksi=)
+Struktur: index.html, judul.html, css/style.css, js/config.js (CONFIG.API_URL, CONFIG.modul), js/app.js, js/judul.js, apps-script/Code.gs (doGet ?aksi= dan doPost {aksi, data}; POST memakai Content-Type text/plain)
 Warna: hijau tua #0f5132 & emas #f4b400, font Plus Jakarta Sans
-Modul selesai: Halaman utama (dashboard)
+Modul selesai: Halaman utama (dashboard), Pengajuan Judul Skripsi (judul.html, sheet "Judul", nomor JDL-tahun-urut, cek status per NIM)
 TUGAS HARI INI: Buat modul [nama] berisi [field]. Tambahkan fungsi baru di Code.gs (doGet/doPost). Kode lengkap per file.
 ```
